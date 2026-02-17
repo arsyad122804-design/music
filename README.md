@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎵 Music Playlist Website
 
-## Getting Started
+Website playlist musik yang dibuat dengan Next.js dan Tailwind CSS. Aplikasi ini dapat memutar musik secara online dengan fitur lengkap seperti play, pause, next, previous, dan progress bar.
 
-First, run the development server:
+## Fitur
 
+- ▶️ Play/Pause musik
+- ⏭️ Next/Previous track
+- 📊 Progress bar dengan seek functionality
+- 🎨 UI modern dengan gradient dan glassmorphism
+- 📱 Responsive design
+- 🎵 Playlist interaktif
+- 🖼️ Cover album dari Unsplash
+
+## Cara Menjalankan
+
+1. Masuk ke folder project:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd music-playlist
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies (jika belum):
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Jalankan development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Buka browser dan akses:
+```
+http://localhost:3000
+```
 
-## Learn More
+## Teknologi
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS
+- SoundHelix (untuk sample musik)
+- Unsplash (untuk cover album)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Struktur Project
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+music-playlist/
+├── app/
+│   ├── page.tsx          # Halaman utama
+│   └── globals.css       # Global styles
+├── components/
+│   ├── MusicPlayer.tsx   # Komponen player
+│   └── Playlist.tsx      # Komponen playlist
+└── next.config.ts        # Konfigurasi Next.js
+```
 
-## Deploy on Vercel
+## Customisasi
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Untuk menambah atau mengubah playlist, edit array `playlist` di file `app/page.tsx`:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```typescript
+const playlist = [
+  {
+    id: 1,
+    title: 'Judul Lagu',
+    artist: 'Nama Artist',
+    url: 'URL_MUSIK.mp3',
+    cover: 'URL_COVER_IMAGE'
+  },
+  // tambahkan lagu lainnya...
+];
+```
